@@ -1,17 +1,25 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_printf.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: yaattaou <yaattaou@student.1337.ma>        +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 21:31:00 by yaattaou          #+#    #+#             */
-/*   Updated: 2026/11/23 21:45:36 by yaattaou         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_printf.h                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/23 21:31:00 by yaattaou         #+#    #+#              */
+/*   Updated: 2026/11/28 06:26:16 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FT_PRINTF_H
 # define FT_PRINTF_H
-int	ft_printf(const char *, ...);
+
+# include <stdarg.h>
+# include <unistd.h>
+
+int	ft_printf(const char *format, ...);
+int	ft_putnbr(int n);
+int	ft_putuint(unsigned int n);
+int	ft_putstr(char *str);
+int	ft_puthex(unsigned int n, int uppercase);
 
 #endif

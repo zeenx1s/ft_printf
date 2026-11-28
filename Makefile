@@ -1,14 +1,14 @@
 NAME = libftprintf.a
-SRCS = ft_printf.c
+SRCS = ft_printf.c ft_putnbr.c ft_putuint.c ft_putchar.c ft_putstr.c ft_puthex.c
 OBJS = ${SRCS:.c=.o}
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-all: 
+all: $(NAME)
 
 $(NAME): $(OBJS)
-		ar rcs $(NAME) $(OBJS);
-%.o: %.c libftprintf.h
+		ar rcs $(NAME) $(OBJS)
+%.o: %.c ft_printf.h
 	$(CC) $(CFLAGS) -c $< -o $@
 clean:
 	rm -f $(OBJS)
