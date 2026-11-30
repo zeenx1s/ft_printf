@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/23 21:31:00 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/11/28 06:26:16 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/11/30 00:48:40 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,7 @@ int	ft_putnbr(int n);
 int	ft_putuint(unsigned int n);
 int	ft_putstr(char *str);
 int	ft_puthex(unsigned int n, int uppercase);
+int	ft_putchar(int c);
+int	ft_putptr(void *ptr);
 
 #endif
