@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/23 21:33:54 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 11:59:04 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 12:06:11 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,4 +61,3 @@ int	ft_printf(const char *format, ...)
 	va_end(args);
 	return (count);
 }
-.

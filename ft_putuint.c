@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/28 04:37:57 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 11:58:35 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 12:06:34 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,4 +22,3 @@ int	ft_putuint(unsigned int n)
 	count += ft_putchar((n % 10) + '0');
 	return (count);
 }
-.

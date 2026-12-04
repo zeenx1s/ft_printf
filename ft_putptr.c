@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/30 00:48:09 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 11:58:43 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 12:06:25 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,4 +38,3 @@ int	ft_putptr(void *ptr)
 	count += put_long_hex(addr);
 	return (count);
 }
-.
