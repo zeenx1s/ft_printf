@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/28 05:15:36 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 10:34:51 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 11:58:50 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,3 +29,4 @@ int	ft_puthex(unsigned int n, int upper)
 	count += write(1, &hex[n % 16], 1);
 	return (count);
 }
+.

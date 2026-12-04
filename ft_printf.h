@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/23 21:31:00 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 10:27:44 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 11:58:57 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,3 +25,4 @@ int	ft_putchar(int c);
 int	ft_putptr(void *ptr);
 
 #endif
+.
