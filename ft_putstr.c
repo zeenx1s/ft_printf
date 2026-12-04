@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/28 04:47:37 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/11/28 05:15:46 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 10:36:31 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,15 @@
 
 int	ft_putstr(char *str)
 {
-	int	i;
+	int	count;
 
-	i = 0;
+	count = 0;
 	if (!str)
+		return (write(1, "(null)", 6));
+	while (str[count])
 	{
-		write(1, "(null)", 6);
-		return (6);
+		ft_putchar(str[count]);
+		count++;
 	}
-	while (str[i])
-	{
-		ft_putchar(str[i]);
-		i++;
-	}
-	return (i);
+	return (count);
 }

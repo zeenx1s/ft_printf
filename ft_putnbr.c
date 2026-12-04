@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/28 04:05:18 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/11/28 04:35:07 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 10:32:53 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,22 +14,22 @@
 
 int	ft_putnbr(int n)
 {
-	int	i;
+	int	count;
 
-	i = 0;
+	count = 0;
 	if (n == -2147483648)
 		return (write(1, "-2147483648", 11));
 	if (n < 0)
 	{
-		i += write(1, "-", 1);
+		count += write(1, "-", 1);
 		n = -n;
 	}
 	if (n >= 10)
 	{
-		i += ft_putnbr(n / 10);
-		i += ft_putchar((n % 10) + '0');
+		count += ft_putnbr(n / 10);
+		count += ft_putchar((n % 10) + '0');
 	}
 	else
-		i += ft_putchar(n + '0');
-	return (i);
+		count += ft_putchar(n + '0');
+	return (count);
 }

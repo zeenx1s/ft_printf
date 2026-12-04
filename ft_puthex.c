@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/28 05:15:36 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/11/30 00:01:15 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/04 10:34:51 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 int	ft_puthex(unsigned int n, int upper)
 {
-	int		i;
-	char	*s;
+	int		count;
+	char	*hex;
 
 	if (upper)
-		s = "0123456789ABCDEF";
+		hex = "0123456789ABCDEF";
 	else
-		s = "0123456789abcdef";
-	i = 0;
+		hex = "0123456789abcdef";
+	count = 0;
 	if (n >= 16)
 	{
-		i += ft_puthex(n / 16, upper);
+		count += ft_puthex(n / 16, upper);
 	}
-	i += write(1, &s[n % 16], 1);
-	return (i);
+	count += write(1, &hex[n % 16], 1);
+	return (count);
 }
