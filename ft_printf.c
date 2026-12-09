@@ -6,7 +6,7 @@
 /*   By: yaattaou <yaattaou@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/23 21:33:54 by yaattaou         #+#    #+#              */
-/*   Updated: 2026/12/04 12:06:11 by yaattaou        ###   ########.fr        */
+/*   Updated: 2026/12/09 01:06:46 by yaattaou        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,7 @@ int	ft_printf(const char *format, ...)
 	int		i;
 	int		count;
 
-	if (!format)
+	if (!format || write(1, "", 0) < 0)
 		return (-1);
 	i = 0;
 	count = 0;
